@@ -27,8 +27,12 @@ jobs:
         env:
           GITHUB_PAGES: 'true'
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+            - uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
+
+      - name: Wait for artifact registration
+        run: sleep 60
+
       - id: deployment
         uses: actions/deploy-pages@v4
