@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  const basePath = process.env.GITHUB_PAGES === "true" ? "/mabrique" : "";
+  const basePath = process.env.GITHUB_PAGES === "true" ? "/landing__mabrique" : "";
 
   return (
     <html

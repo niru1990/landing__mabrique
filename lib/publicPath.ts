@@ -1,7 +1,7 @@
 
 const BASE_PATH =
   process.env.GITHUB_PAGES === "true"
-    ? "/mabrique"
+    ? "/landing__mabrique"
     : "";
 
 export function publicPath(path: string): string {

@@ -6,7 +6,7 @@ const isGitHubPages = process.env.GITHUB_PAGES === "true";
 const nextConfig: NextConfig = {
   /* config options here */
   output: 'export',
-  basePath: isGitHubPages ? "/mabrique" : "",
+  basePath: isGitHubPages ? "/landing__mabrique" : "",
   images: {
     remotePatterns: [],
     unoptimized: true,
