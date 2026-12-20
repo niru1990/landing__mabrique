@@ -62,7 +62,7 @@
     ]
   },
   "decotarionImage": {
-    "acaciaImage": "/acacia_derecha.png",
+    "image": "/Logo_sin_fondo.png",
     "tarjetas" : "/contactanos.JPG"
   },
   "features": [

@@ -84,10 +84,10 @@ export default function Home() {
 
           {/* Título con acacia a la izquierda */}
           <div className="flex items-center gap-3 md:gap-4">
-            {content.decotarionImage.acaciaImage && (
+            {content.decotarionImage.image && (
               <div className="relative w-10 h-10 sm:w-14 sm:h-14 md:w-20 md:h-20 shrink-0">
                 <Image
-                  src={publicPath(content.decotarionImage.acaciaImage)}
+                  src={publicPath(content.decotarionImage.image)}
                   alt="Acacia"
                   fill
                   sizes="(max-width: 639px) 40px, (max-width: 767px) 56px, 80px"
@@ -126,10 +126,10 @@ export default function Home() {
 
           {/* Título con acacia a la izquierda */}
           <div className="flex items-center gap-3 md:gap-4">
-            {content.decotarionImage.acaciaImage && (
+            {content.decotarionImage.image && (
               <div className="relative w-10 h-10 sm:w-14 sm:h-14 md:w-20 md:h-20 shrink-0">
                 <Image
-                  src={publicPath(content.decotarionImage.acaciaImage)}
+                  src={publicPath(content.decotarionImage.image)}
                   alt="Acacia"
                   fill
                   sizes="(max-width: 639px) 40px, (max-width: 767px) 56px, 80px"
@@ -169,10 +169,10 @@ export default function Home() {
         <div className="max-w-4xl mx-auto text-left space-y-6 mb-12">
           {/* Título con acacia a la izquierda */}
           <div className="flex items-center gap-3 md:gap-4">
-            {content.decotarionImage.acaciaImage && (
+            {content.decotarionImage.image && (
               <div className="relative w-10 h-10 sm:w-14 sm:h-14 md:w-20 md:h-20 shrink-0">
                 <Image
-                  src={publicPath(content.decotarionImage.acaciaImage)}
+                  src={publicPath(content.decotarionImage.image)}
                   alt="Acacia"
                   fill
                   sizes="(max-width: 639px) 40px, (max-width: 767px) 56px, 80px"
@@ -246,10 +246,10 @@ export default function Home() {
 
           {/* Título con acacia a la izquierda */}
           <div className="flex items-center gap-3 md:gap-4">
-            {content.decotarionImage.acaciaImage && (
+            {content.decotarionImage.image && (
               <div className="relative w-10 h-10 sm:w-14 sm:h-14 md:w-20 md:h-20 shrink-0">
                 <Image
-                  src={publicPath(content.decotarionImage.acaciaImage)}
+                  src={publicPath(content.decotarionImage.image)}
                   alt="Acacia"
                   fill
                   sizes="(max-width: 639px) 40px, (max-width: 767px) 56px, 80px"
@@ -317,10 +317,10 @@ export default function Home() {
 
           {/* Título */}
           <div className="flex items-center gap-3 md:gap-4 mb-10">
-            {content.decotarionImage.acaciaImage && (
+            {content.decotarionImage.image && (
               <div className="relative w-10 h-10 sm:w-14 sm:h-14 md:w-20 md:h-20 shrink-0">
                 <Image
-                  src={publicPath(content.decotarionImage.acaciaImage)}
+                  src={publicPath(content.decotarionImage.image)}
                   alt="Acacia"
                   fill
                   sizes="(max-width: 639px) 40px, (max-width: 767px) 56px, 80px"
