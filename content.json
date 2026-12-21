@@ -3,7 +3,7 @@
     "encabezado": "",
     "title": "", 
     "subtitle": " ",
-    "leftImage": "/mabrique_cromado.jfif",
+    "leftImage": "/mabrique_cromado2.jfif",
     "rightImage": ""
   },
   "heroDescription": {
@@ -63,7 +63,7 @@
   },
   "decotarionImage": {
     "image": "/Logo_sin_fondo.png",
-    "tarjetas" : "/contactanos.JPG"
+    "tarjetas" : "/Logo_sin_fondo.png"
   },
   "features": [
     {
